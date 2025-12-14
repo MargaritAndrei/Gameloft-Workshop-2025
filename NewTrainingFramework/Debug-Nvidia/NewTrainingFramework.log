@@ -1,0 +1,17 @@
+﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  NewTrainingFramework.cpp
+C:\Users\andreimargarit\Desktop\proiect_2015\NewTrainingFramework_2015\NewTrainingFramework\NewTrainingFramework.cpp(391,16): warning C4566: character represented by universal-character-name '\u0103' cannot be represented in the current code page (1252)
+  (compiling source file '/NewTrainingFramework.cpp')
+  
+C:\Users\andreimargarit\Desktop\proiect_2015\NewTrainingFramework_2015\Utilities\rapidxml_utils.hpp(40,25): warning C4244: 'initializing': conversion from 'std::streamoff' to 'size_t', possible loss of data
+  (compiling source file '/NewTrainingFramework.cpp')
+      C:\Users\andreimargarit\Desktop\proiect_2015\NewTrainingFramework_2015\Utilities\rapidxml_utils.hpp(40,25):
+      the template instantiation context (the oldest one first) is
+          C:\Users\andreimargarit\Desktop\proiect_2015\NewTrainingFramework_2015\NewTrainingFramework\NewTrainingFramework.cpp(383,19):
+          see reference to class template instantiation 'rapidxml::file<char>' being compiled
+          C:\Users\andreimargarit\Desktop\proiect_2015\NewTrainingFramework_2015\Utilities\rapidxml_utils.hpp(28,9):
+          while compiling class template member function 'rapidxml::file<char>::file(const char *)'
+              C:\Users\andreimargarit\Desktop\proiect_2015\NewTrainingFramework_2015\NewTrainingFramework\NewTrainingFramework.cpp(383,23):
+              see the first reference to 'rapidxml::file<char>::file' in 'main'
+  
+  NewTrainingFramework.vcxproj -> C:\Users\andreimargarit\Desktop\proiect_2015\NewTrainingFramework_2015\BIN-Nvidia\NewTrainingFramework.exe
